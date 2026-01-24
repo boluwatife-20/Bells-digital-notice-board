@@ -68,7 +68,7 @@ These features can be added in future versions.
 
 ## 🌍 Live Demo
 The project is hosted using GitHub Pages:  
-👉 *Add your GitHub Pages link here*
+👉 *https://github.com/boluwatife-20/Bells-Digital-Notice-Board/edit/main/README.md*
 
 ---
 
@@ -89,3 +89,4 @@ Bells University of Technology
 
 ## 📄 License
 This project is for academic purposes only.
+
